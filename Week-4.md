@@ -1,1 +1,2 @@
-xx
+This week, all members of Havalısan Inc. attended the meeting conducted on Monday evening.  In the meeting, we have discussed four projects roughly. However, we could not make a decision. This was not an unexpected result since we all were from different areas. That is, expect for Cihat and Semih, our specialization fields are different. Since I am from the electronics area, I thought that learning from Gimme Fast Project make more contribution than others. In other words, in this project, if we choose, I will learn many things about the Visible Light Communication. As a result we decided to assign a member to one of the project and do research on the projects.
+  
